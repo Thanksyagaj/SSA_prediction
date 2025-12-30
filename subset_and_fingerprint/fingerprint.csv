@@ -1,0 +1,16 @@
+precursor_name,cnt,type
+ZrCl4,436,MetalSource
+ZrOCl2·8H2O,32,MetalSource
+DMF,523,Solvent
+H2BDC,475,OrganicLinker
+HAc,106,Modulator
+HCl,81,Modulator
+BA,24,Modulator
+formic acid,20,Modulator
+H2O,7,Modulator
+ammonia aqueous,4,Modulator
+DMF,315,CentrifugalWashing
+MeOH,149,CentrifugalWashing
+EtOH,139,CentrifugalWashing
+acetone,39,CentrifugalWashing
+H2O,24,CentrifugalWashing
